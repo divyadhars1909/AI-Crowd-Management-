@@ -1,0 +1,21 @@
+kind = "web"
+previewPath = "/"
+title = "Crowd Density Monitoring"
+version = "1.0.0"
+id = "artifacts/crowd-density"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 18876
+
+[services.development]
+run = "cd /home/runner/workspace/artifacts/crowd-density && python3 app.py"
+
+[services.env]
+PORT = "18876"
